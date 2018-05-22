@@ -1,1 +1,1 @@
-Se cuentan actualmente con diversas paginas en donde brindan un precio promedio en diferentes lugares de supermercados de prestigio pero en ciudades o incluso en estados grandes, sin comparar el precio con diferentes lugares de venta
+Se cuentan actualmente con diversas paginas en donde brindan un precio promedio en diferentes lugares de supermercados de prestigio pero en ciudades o incluso en estados grandes, sin comparar el precio con diferentes lugares de venta, asi como de la Profeco que es una organización que promueve y protege los derechos del consumidor
