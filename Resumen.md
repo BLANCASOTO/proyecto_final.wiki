@@ -1,0 +1,1 @@
+La economía de nuestro país actualmente se ve demasiado afectada ya que los precios de la canasta básica suben constante mente ya sea anualmente como lo es cada periodo o dependiendo la temporada en la que nos encontremos 
