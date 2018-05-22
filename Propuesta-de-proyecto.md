@@ -8,6 +8,6 @@ Objetivo
 
 
 Existen direfentes supermecados de prestigio popular que brindan sus respectivos precios en un sitio web propio.
-Con esta herramienta se busca ayu
+Con esta herramienta se busca ayudar a la poblacion 
 
 En la actualidad no hay ninguna herramienta móvil en donde se haga una estadística de los precios reales de consumo básico diario
