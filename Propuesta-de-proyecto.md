@@ -1,4 +1,4 @@
-# La población mexicana hoy en día busca como optimizar recursos así como ahorrar dinero al adquirir los alimentos de la canasta básica, lo hace comprando precios en diferentes lugares ya sea desde los mercados, plazas, o centro comerciales para así llevar el mismo producto pero a un mejor precio. 
+La población mexicana hoy en día busca como optimizar recursos así como ahorrar dinero al adquirir los alimentos de la canasta básica, lo hace comprando precios en diferentes lugares ya sea desde los mercados, plazas, o centro comerciales para así llevar el mismo producto pero a un mejor precio. 
 
 
 
