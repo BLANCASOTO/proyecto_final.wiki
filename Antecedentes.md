@@ -1,0 +1,1 @@
+En la actualidad no hay ninguna herramienta móvil en donde se haga una estadística de los precios reales de consumo básico diario
