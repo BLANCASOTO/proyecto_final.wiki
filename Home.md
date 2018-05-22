@@ -12,7 +12,7 @@
     
     
 
-3.Marco teórico
+3. Marco teórico
 * 3.1 Investigación previa y/o documentación
     
 
