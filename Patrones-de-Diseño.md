@@ -35,12 +35,12 @@ Por supuesto, hay situaciones conocidas en las que un patrón u otro nos puede a
 
 Pero a partir de ese punto estás solo. Necesitarás conocer qué tipo de problemas soluciona cada uno y descubrir cómo aplicarlo a casos concretos. Como comentaba en el artículo de los miedos, en este caso lo mejor que te puede pasar es que encuentres a un compañero que los domine y que te haga de mentor. Pégate a él y exprímelo hasta que tengas todo su conocimiento. En caso contrario, practica, practica y practica.
 
-# # Listado de patrones de diseño
+## Listado de patrones de diseño
 Este es el listado de los patrones de diseño más conocidos. Poco a poco iré escribiendo artículos sobre cada uno de ellos y los iré enlazando aquí. Es un proceso largo porque son muchos y quiero encontrar la mejor forma de explicarlos, pero llegará el día en que tengamos aquí un listado completo que te sirva de referencia.
 
 Los patrones se dividen en distintos grupos según el tipo de problema que resuelven, a saber:
 
-## Patrones creacionales
+# Patrones creacionales
 Son los que facilitan la tarea de creación de nuevos objetos, de tal forma que el proceso de creación pueda ser desacoplado de la implementación del resto del sistema.
 
 Los patrones creacionales están basados en dos conceptos:
@@ -55,7 +55,7 @@ Factory Method: Expone un método de creación,  delegando en las subclases la i
 Builder: Separa la creación de un objeto complejo de su estructura, de tal forma que el mismo proceso de construcción nos puede servir para crear representaciones diferentes.
 Singleton: limita a uno el número de instancias posibles de una clase en nuestro programa, y proporciona un acceso global al mismo.
 Prototype: Permite la creación de objetos basados en “plantillas”. Un nuevo objeto se crea a partir de la clonación de otro objeto.
-## Patrones estructurales
+# Patrones estructurales
 Son patrones que nos facilitan la modelización de nuestros software especificando la forma en la que unas clases se relacionan con otras.
 
 Los patrones estructurales especifican la forma en que unas clases se relacionan con otras. ﻿CLIC PARA TUITEAR
@@ -85,7 +85,7 @@ State: Permite modificar la forma en que un objeto se comporta en tiempo de ejec
 Strategy: Permite la selección del algoritmo que ejecuta cierta acción en tiempo de ejecución.
 Template Method: Especifica el esqueleto de un algoritmo, permitiendo a las subclases definir cómo implementan el comportamiento real.
 Visitor: Permite separar el algoritmo de la estructura de datos que se utilizará para ejecutarlo. De esta forma se pueden añadir nuevas operaciones a estas estructuras sin necesidad de modificarlas.
-# # Conclusión
+# Conclusión
 Como ves, nos encontramos ante una lista muy variada de patrones que nos dan la oportunidad de crear nuestro código de manera mucho más sencilla con estructuras probadas y que funcionan. La mayor complejidad radica en saber cuándo utilizarlas, algo que nos dará la práctica.
 
 Es lógico que sólo con la pequeña definición que he dado no termines de entender para qué sirven algunos, por eso iré creando artículos para cada uno donde hablar de ellos en profundidad.
