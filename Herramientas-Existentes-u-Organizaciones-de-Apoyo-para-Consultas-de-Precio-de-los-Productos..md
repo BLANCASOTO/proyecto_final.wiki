@@ -1,0 +1,3 @@
+Actualmente existen herramientas de consulta publicas como **Profeco e Inegi**( páginas de gobierno) que ofrecen un servicio en el cual la información solo es mostrada de manera mensual y anual.
+
+Y otras como [SNIIM](http://www.economia-sniim.gob.mx/2010prueba/FrutasFec.asp?Cons=D&prod=T&dest=130&ori=T&dqDia=30&dqMes=5&dqAnio=2018&aqDia=30&aqMes=5&aqAnio=2018&PrePor=Pres&Formato=Nor&submit=Ver+Resultados) que otorgan una lista de cotejo en foormato web y excel 
