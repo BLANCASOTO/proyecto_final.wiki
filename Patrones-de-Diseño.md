@@ -35,12 +35,12 @@ Por supuesto, hay situaciones conocidas en las que un patrón u otro nos puede a
 
 Pero a partir de ese punto estás solo. Necesitarás conocer qué tipo de problemas soluciona cada uno y descubrir cómo aplicarlo a casos concretos. Como comentaba en el artículo de los miedos, en este caso lo mejor que te puede pasar es que encuentres a un compañero que los domine y que te haga de mentor. Pégate a él y exprímelo hasta que tengas todo su conocimiento. En caso contrario, practica, practica y practica.
 
-## Listado de patrones de diseño
+# Listado de patrones de diseño
 Este es el listado de los patrones de diseño más conocidos. Poco a poco iré escribiendo artículos sobre cada uno de ellos y los iré enlazando aquí. Es un proceso largo porque son muchos y quiero encontrar la mejor forma de explicarlos, pero llegará el día en que tengamos aquí un listado completo que te sirva de referencia.
 
 Los patrones se dividen en distintos grupos según el tipo de problema que resuelven, a saber:
 
-# Patrones creacionales
+## Patrones creacionales
 Son los que facilitan la tarea de creación de nuevos objetos, de tal forma que el proceso de creación pueda ser desacoplado de la implementación del resto del sistema.
 
 Los patrones creacionales están basados en dos conceptos:
@@ -55,7 +55,7 @@ Factory Method: Expone un método de creación,  delegando en las subclases la i
 Builder: Separa la creación de un objeto complejo de su estructura, de tal forma que el mismo proceso de construcción nos puede servir para crear representaciones diferentes.
 Singleton: limita a uno el número de instancias posibles de una clase en nuestro programa, y proporciona un acceso global al mismo.
 Prototype: Permite la creación de objetos basados en “plantillas”. Un nuevo objeto se crea a partir de la clonación de otro objeto.
-# Patrones estructurales
+## Patrones estructurales
 Son patrones que nos facilitan la modelización de nuestros software especificando la forma en la que unas clases se relacionan con otras.
 
 Los patrones estructurales especifican la forma en que unas clases se relacionan con otras. ﻿CLIC PARA TUITEAR
@@ -68,7 +68,7 @@ Decorator: Permite añadir funcionalidad extra a un objeto (de forma dinámica o
 Facade: Una facade (o fachada) es un objeto que crea una interfaz simplificada para tratar con otra parte del código más compleja, de tal forma que simplifica y aísla su uso. Un ejemplo podría ser crear una fachada para tratar con una clase de una librería externa.
 Flyweight: Una gran cantidad de objetos comparte un mismo objeto con propiedades comunes con el fin de ahorrar memoria.
 Proxy: Es una clase que funciona como interfaz hacia cualquier otra cosa: una conexión a Internet, un archivo en disco o cualquier otro recurso que sea costoso o imposible de duplicar.
-Patrones de comportamiento
+## Patrones de comportamiento
 En este último grupo se encuentran la mayoría de los patrones, y se usan para gestionar algoritmos, relaciones y responsabilidades entre objetos.
 
 Los patrones de comportamiento gestionan algoritmos, relaciones y responsabilidades entre objetos. ﻿CLIC PARA TUITEAR
@@ -85,6 +85,60 @@ State: Permite modificar la forma en que un objeto se comporta en tiempo de ejec
 Strategy: Permite la selección del algoritmo que ejecuta cierta acción en tiempo de ejecución.
 Template Method: Especifica el esqueleto de un algoritmo, permitiendo a las subclases definir cómo implementan el comportamiento real.
 Visitor: Permite separar el algoritmo de la estructura de datos que se utilizará para ejecutarlo. De esta forma se pueden añadir nuevas operaciones a estas estructuras sin necesidad de modificarlas.
+Patrones Estructurales
+Adaptador (Adapter): Convierte una interfaz en otra.
+
+Puente (Bridge): Desacopla una abstracción de su implementación permitiendo modificarlas independientemente.
+
+Objeto Compuesto (Composite): Utilizado para construir objetos complejos a partir de otros más simples, utilizando para ello la composición recursiva y una estructura de árbol.
+
+Envoltorio (Decorator): Permite añadir dinámicamente funcionalidad a una clase existente, evitando heredar sucesivas clases para incorporar la nueva funcionalidad.
+
+Fachada (Facade): Permite simplificar la interfaz para un subsistema.
+
+Peso Ligero (Flyweight): Elimina la redundancia o la reduce cuando tenemos gran cantidad de objetos con información idéntica.
+
+Apoderado (Proxy): Un objeto se aproxima a otro.
+
+Cadena de responsabilidad (Chain of responsibility): La base es permitir que más de un objeto tenga la posibilidad de atender una petición.
+
+Orden (Command): Encapsula una petición como un objeto dando la posibilidad de “deshacer” la petición.
+
+Intérprete (Interpreter): Intérprete de lenguaje para una gramática simple y sencilla.
+
+Iterador (Iterator): Define una interfaz que declara los métodos necesarios para acceder secuencialmente a una colección de objetos sin exponer su estructura interna.
+
+Mediador (Mediator): Coordina las relaciones entre sus asociados. Permite la interacción de varios objetos, sin generar acoples fuertes en esas relaciones.
+
+Recuerdo (Memento): Almacena el estado de un objeto y lo restaura posteriormente.
+
+Observador (Observer): Notificaciones de cambios de estado de un objeto.
+
+Public Class Articulo 
+   Delegate Sub DelegadoCambiaPrecio(ByVal unPrecio As Object) 
+   Public Event CambiaPrecio As DelegadoCambiaPrecio 
+   Dim _cambiaPrecio As Object 
+   Public WriteOnly Property Precio() 
+      Set(ByVal value As Object) 
+         _cambiaPrecio = value 
+         RaiseEvent CambiaPrecio(_cambiaPrecio) 
+      End Set 
+   End Property 
+End Class 
+Public Class ArticuloObservador 
+   Public Sub Notify(ByVal unObjecto As Object) 
+      Console.WriteLine("El nuevo precio es:" & unObjecto) 
+   End Sub 
+
+End Class
+
+Estado (Server): Se utiliza cuando el comportamiento de un objeto cambia dependiendo del estado del mismo.
+
+Estrategia (Strategy): Utilizado para manejar la selección de un algoritmo.
+
+Método plantilla (Template Method): Algoritmo con varios pasos suministrados por una clase derivada.
+
+Visitante (Visitor): Operaciones aplicadas a elementos de una estructura de objetos heterogénea.
 # Conclusión
 Como ves, nos encontramos ante una lista muy variada de patrones que nos dan la oportunidad de crear nuestro código de manera mucho más sencilla con estructuras probadas y que funcionan. La mayor complejidad radica en saber cuándo utilizarlas, algo que nos dará la práctica.
 
