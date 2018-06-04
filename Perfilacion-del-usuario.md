@@ -1,0 +1,3 @@
+# Perfilacion de usuario# 
+Los usuarios dentro de esta plataforma serán personas con alrededor de 18 a 45 años de edad, ya que en este rango están las amas de casa que son las encargadas de acudir a los supermercados por los alimentos, y regularmente son las que administran los recursos económicos dentro de un hogar.
+Deben tener un conocimiento básico en navegación en aplicaciones que actualmente según estudios de (ENDUTHI) Encuesta Nacional sobre Disponibilidad y Uso de las Tecnologías de Información en los Hogares el 71.5% de la población mexicana usa el teléfono móvil así como el rango de edad que es de 18 años a 59. La población de esta edad cuenta con un teléfono inteligente así como acceso a internet.
