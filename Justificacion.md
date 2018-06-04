@@ -1,1 +1,1 @@
-Con la ayuda de la aplicación se buscara preservar un poco mas de la economía de las familias 
+Con la ayuda de la plataforma se buscara preservar un poco mas de la economía de las familias, por medio de esta se daran a conocer los precios de los productos de consumo diario, y asi pemitir hacer una comparacion de distintos prestadores de servicios y asi ayudar al usuario a una mejor seleccion.
