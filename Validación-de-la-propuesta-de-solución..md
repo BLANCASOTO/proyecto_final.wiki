@@ -1,0 +1,1 @@
+verificación con datos reales la necesidad,el impacto que hace la propuesta de dicha plataforma,asi como la necesidad de esta.
