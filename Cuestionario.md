@@ -11,7 +11,7 @@ Con este reactivo se conocerá la forma en que el cliente usualmente compra su m
 La frecuencia de compra sera equivalente a la frecuencia de uso del producto o servicio a desarrollar
 
 
-¿cuanto tiempo tarda comprando su mandad?
+# ¿cuanto tiempo tarda comprando su mandad?
 a)media hora b)1 hora  c) 1:30   d)mas de dos horas
 
 # ¿Que prefiere Compra un producto de calidad o barato o ambos ?
