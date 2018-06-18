@@ -37,9 +37,9 @@ Otro propósito será conocer que distancia máxima estarían dispuestos a viaja
 
 # ¿Qué medio de transporte usa comprar sus mandado?
 A) Caminar  
-B) Colectiva, microbus   
-C)Bicicleta, Animal de transporte  
-D) Automóvil propio, Motocicleta  
+B) Transporte publico 
+C) Automóvil propio 
+D)Motocicleta Bicicleta
 
 Esta cuestión arrojara si utiliza medio de transporte para comprar los productos
 
