@@ -20,8 +20,12 @@ a)media hora b)1 hora  c) 1:30   d)mas de dos horas
 # ¿Al momento de comprar un producto en que se basa más?
  a) Productos caros y de calidad  b) productos similares más baratos y/o de menor calidad c) ambos
 
+# ¿Aproximadamente a cuanto ascienden tus ingresos mensuales?
+
+# ¿Qué porcentaje de ingreso destinas a tus compras?
 
 # ¿Aproximadamente cuanto gasta en sus compras ?
+
 # ¿Le gustaria que existiera una aplicación la cual le muestre la ruta mas cercana para comprar sus cosas de canasta básica?
 
 # ¿Qué tanto recorre para poder adquirir sus productos?
