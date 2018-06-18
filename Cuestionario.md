@@ -22,9 +22,9 @@ a)media hora b)1 hora  c) 1:30   d)mas de dos horas
 
 
 # ¿Aproximadamente cuanto gasta en sus compras ?
-a)de 500  a 999 
+a) de 100 a 499 b)de 500  a 999 b)de 1000 a 1499 c)Mas de 1500 
 
-# ¿Le gustaria que existiera una aplicación la cual le muestre la ruta mas cercana para comprar sus cosas de canasta básica?
+# ¿utilizaria una aplicación la cual le muestre la ruta mas cercana para comprar sus cosas de canasta básica?
 
 # ¿Qué tanto recorre para poder adquirir sus productos?
 Esta pregunta arrojara un promedio de distancia para adquirir productos
