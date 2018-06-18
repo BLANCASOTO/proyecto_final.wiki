@@ -19,15 +19,16 @@ a)media hora b)1 hora  c) 1:30   d)mas de dos horas
 # ¿Aproximadamente cuanto gasta en sus compras ?
 # ¿Le gustaria que existiera una aplicación la cual le muestre la ruta mas cercana para comprar sus cosas de canasta básica?
 
-# ¿Qué distancia recorre para poder adquirir sus productos?
+# ¿Qué tanto recorre para poder adquirir sus productos?
 Esta pregunta arrojara un promedio de distancia para adquirir productos
+Otro propósito será conocer que distancia máxima estarían dispuestos a viajar
 
-# ¿Utiliza algún medio de transporte para comprar sus productos?
+# ¿Qué medio de transporte usa comprar sus mandado?
 Esta cuestión arrojara si utiliza medio de transporte para comprar los productos
 
-# ¿Tiene alguna forma de comparar los precios de un producto en diferentes tiendas?
+# ¿Que forma de comparar los precios de un producto en diferentes lugares usa?
 Esta pregunta nos dará información de que si el cliente tiene formas de comparar precios de productos
 
-# ¿Conoce alguna aplicación que le ayude a encontrar el producto que necesita?
+# ¿Conoce alguna aplicación que le ayude a encontrar productos de mandado más barato?
 Esta pregunta extraerá el conocimiento de aplicaciones que usa para sus compras
 
