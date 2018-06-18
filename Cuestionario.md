@@ -47,7 +47,7 @@ Esta cuestión arrojara si utiliza medio de transporte para comprar los producto
 Esta pregunta nos dará información de que si el cliente tiene formas de comparar precios de productos
 
 # ¿Conoce alguna aplicación que le ayude a encontrar productos de mandado más barato?
-A) Si 
+A) Si   
 B) No 
 
 Esta pregunta extraerá el conocimiento de aplicaciones que usa para sus compras
