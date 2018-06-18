@@ -30,15 +30,17 @@ a) de 100 a 499 b)de 500  a 999 b)de 1000 a 1499 c)Mas de 1500
 A) 0 a 500 metros   
 B)de 500 metros a 1 km   
 C) de 1 km a 2 km   
-D) mas de 2 km
+D) mas de 2 km  
+
 Esta pregunta arrojara un promedio de distancia para adquirir productos
 Otro propósito será conocer que distancia máxima estarían dispuestos a viajar
 
 # ¿Qué medio de transporte usa comprar sus mandado?
 A) Caminar  
 B) Colectiva, microbus   
-C)Bicicleta, Animal de transporte 
-D) Automóvil propio, Motocicleta
+C)Bicicleta, Animal de transporte  
+D) Automóvil propio, Motocicleta  
+
 Esta cuestión arrojara si utiliza medio de transporte para comprar los productos
 
 # ¿Que forma de comparar los precios de un producto en diferentes lugares usa?
@@ -46,6 +48,7 @@ Esta pregunta nos dará información de que si el cliente tiene formas de compar
 
 # ¿Conoce alguna aplicación que le ayude a encontrar productos de mandado más barato?
 A) Si
-B) No
+B) No 
+
 Esta pregunta extraerá el conocimiento de aplicaciones que usa para sus compras
 
