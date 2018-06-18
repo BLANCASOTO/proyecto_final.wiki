@@ -10,11 +10,16 @@ Con este reactivo se conocerá la forma en que el cliente usualmente compra su m
 # ¿Con que frecuencia compra su mandado?
 La frecuencia de compra sera equivalente a la frecuencia de uso del producto o servicio a desarrollar
 
+# ¿En qué horario prefiere realizar sus compras?
+ a) Mañanas b) medio día c) tarde 
+
 
 # ¿cuanto tiempo tarda comprando su mandado?
 a)media hora b)1 hora  c) 1:30   d)mas de dos horas
 
-# ¿Que prefiere Compra un producto de calidad o barato o ambos ?
+# ¿Al momento de comprar un producto en que se basa más?
+ a) Productos caros y de calidad  b) productos similares más baratos y/o de menor calidad c) ambos
+
 
 # ¿Aproximadamente cuanto gasta en sus compras ?
 # ¿Le gustaria que existiera una aplicación la cual le muestre la ruta mas cercana para comprar sus cosas de canasta básica?
