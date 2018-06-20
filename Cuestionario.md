@@ -11,20 +11,18 @@ Con este reactivo se conocerá la forma en que el cliente usualmente compra su m
 La frecuencia de compra sera equivalente a la frecuencia de uso del producto o servicio a desarrollar
 
 # ¿En qué horario prefiere realizar sus compras?
- a) Mañanas b) medio día c) tarde 
+ a) Mañanas b) Medio día c) tarde 
 
 
 # ¿cuanto tiempo tarda comprando su mandado?
 a)media hora b)1 hora  c) 1:30   d)mas de dos horas
 
 # ¿Al momento de comprar un producto en que se basa más?
- a) Productos caros y de calidad  b)productos más baratos y de menor calidad   c) productos económicos sin importar la calidad
+ a) Productos caros y de calidad  b)Productos más baratos y de menor calidad   c) Productos económicos sin importar la calidad
 
 
 # ¿Aproximadamente cuanto gasta en sus compras ?
-a) de 100 a 499 b)de 500  a 999 b)de 1000 a 1499 c)Mas de 1500 
-
-# ¿utilizaria una aplicación la cual le muestre la ruta mas cercana para comprar sus cosas de canasta básica?
+a) De 100 a 499 b)De 500  a 999 b)De 1000 a 1499 c)Mas de 1500 
 
 # ¿Qué distancia recorre para poder adquirir sus productos?
 A) 0 a 500 metros   
@@ -43,6 +41,10 @@ D)Motocicleta Bicicleta
 
 Esta cuestión arrojara si utiliza medio de transporte para comprar los productos
 
+
+
+
+
 # ¿Que forma de comparar los precios de un producto en diferentes lugares usa?
 Esta pregunta nos dará información de que si el cliente tiene formas de comparar precios de productos
 
@@ -51,4 +53,7 @@ A) Si
 B) No 
 
 Esta pregunta extraerá el conocimiento de aplicaciones que usa para sus compras
+
+
+# ¿Utilizaría una aplicación la cual le muestre la ruta mas cercana para comprar sus cosas de canasta básica?
 
