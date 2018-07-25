@@ -1,1 +1,1 @@
-[https://docs.google.com/document/d/1n245dCJQWE8L5BWxQm5x-EgbOwySD4JtvZonuDMkseo/edit?usp=sharing](documento compartido)
+[documento compartido](https://docs.google.com/document/d/1n245dCJQWE8L5BWxQm5x-EgbOwySD4JtvZonuDMkseo/edit?usp=sharing)
